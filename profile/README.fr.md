@@ -55,8 +55,8 @@ C'est la base d'un **ressenti d'interaction plus cohérent** : ce qui se passe a
 |---|---|
 | **SAWM** | Les parcours d'agents, les outils et la coordination dans les autorisations de l'application. |
 | **Basira** | La mémoire évolutive, l'historique, la provenance et les contextes gouvernés. |
-| **TSST** | Le rappel de preuves pertinentes selon les dimensions sémantiques, temporelles et contextuelles, après contrôle des droits. |
-| **ODVL** | Le reclassement des preuves entre l'activité courante et les fondations de la mémoire, sans ajouter ni retirer de preuve, ni en établir la vérité. |
+| **TSST** | Le rappel de preuves pertinentes. |
+| **ODVL** | Le reclassement de la mémoire. |
 
 ```mermaid
 flowchart LR

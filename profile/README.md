@@ -55,8 +55,8 @@ This is the foundation for a more coherent **feeling of interaction**: what happ
 |---|---|
 | **SAWM** | Agent workflows, tools and coordination within the permissions of the application. |
 | **Basira** | Evolving memory, history, provenance and governed contexts. |
-| **TSST** | Retrieve relevant evidence across semantic, temporal and contextual dimensions, after access checks. |
-| **ODVL** | Re-rank memory evidence between current activity and deeper foundations, without adding or removing evidence, or establishing its truth. |
+| **TSST** | Retrieve relevant evidence. |
+| **ODVL** | Re-rank memory. |
 
 ```mermaid
 flowchart LR
