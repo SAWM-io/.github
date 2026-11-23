@@ -61,8 +61,8 @@ This is the foundation for a more coherent **feeling of interaction**: what happ
 ```mermaid
 flowchart LR
     E[Observations and feedback] --> B[Basira: history and provenance]
-    B --> T[TSST: contextual recall]
-    T --> O[ODVL: evidence ranking]
+    B --> T[TSST: retrieve evidence]
+    T --> O[ODVL: re-rank memory]
     O --> A[SAWM or your agents]
     A --> P[Authorised tools and actions]
     P --> E

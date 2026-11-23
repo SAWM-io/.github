@@ -61,8 +61,8 @@ C'est la base d'un **ressenti d'interaction plus cohérent** : ce qui se passe a
 ```mermaid
 flowchart LR
     E[Observations et retours] --> B[Basira : histoire et provenance]
-    B --> T[TSST : rappel contextuel]
-    T --> O[ODVL : classement des preuves]
+    B --> T[TSST : rappel de preuves]
+    T --> O[ODVL : reclassement de la mémoire]
     O --> A[SAWM ou vos agents]
     A --> P[Outils et actions autorises]
     P --> E
