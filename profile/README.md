@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SAWM-io/.github/main/profile/assets/logo.png" alt="SAWM" width="96">
+<img src="https://raw.githubusercontent.com/SAWM-io/.github/main/profile/assets/sawm-basira-flower.png" alt="SAWM &amp; Basira" width="96">
 
 # SAWM × Basira
 
